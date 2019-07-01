@@ -86,6 +86,8 @@ output: RMSE and R2 score is defined.
 
    code:[view code](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/classifier.py)
 
+  Dataset used: [cancer.csv](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Datasets/cancer.csv)
+
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/5_1.PNG?raw=true)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/5_2.PNG?raw=true)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/5_3.PNG?raw=true)
