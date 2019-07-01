@@ -102,17 +102,32 @@ output: RMSE and R2 score is defined.
 
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/6_1.PNG?raw=true)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/6_2.PNG?raw=true)
+
+
+ output:
+
+  plotter view:
+
+  Elbow method:
+
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/6_3.PNG?raw=true)
-
-output:
-
- plotter view:
 
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/6_4.PNG?raw=true)
 
 siloutte score: clearly the silhoutte score improves with the cluster number
 
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-1/Documentation/screenshot/6_5.PNG?raw=true)
+
+**Conclusion:**
+
+We have completed the assignments covering fundamentals of python and have trained classifier with models like SVM, KNN, Naïve Byes. We have also applied Kmeans clustering and plotted the clusters successfully. We have also created Multiple regression and evaluated R2, RMSE scores successfully.
+
+**References:**
+
+* https://www.kaggle.com/
+
+
+
 
 
 
