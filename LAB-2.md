@@ -85,6 +85,7 @@ Workflow: -
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_2.PNG)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_3.PNG)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_4.PNG)
+
 Model	Accuracy
 CNN	87.65
 LSTM	99.07
@@ -124,6 +125,7 @@ The accuracy for LSTM model while text classification is higher than of CNN mode
 Datasets: -
 https://www.kaggle.com/
 https://keras.io/datasets/
+
 We have downloaded 4 datasets, 
                       Dataset	Usage
 SPAM-Data	Text Classification
