@@ -38,6 +38,7 @@ Objectives: -
 * Training text classification & image classification model with different dataset and check the accuracy score for each model.
 * Creating LSTM model for text classification.
 * Comparing CNN and LSTM model for text classification
+
 Methods: -
 * Created notebooks in GoogleColab.
 * 	Downloaded the dataset from Kaggle.
