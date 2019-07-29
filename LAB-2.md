@@ -31,17 +31,18 @@ Bhavaz Akula (2)
 
 Introduction: -
 The assignment is targeted to cover D/L concepts and trying hands on neural network models with different dataset using KERAS.
+
 Objectives: -
-•	Creating regression and evaluating the model with MAE and Loss score.
-•	Creating CNN models
-•	Training text classification & image classification model with different dataset and check the accuracy score for each model.
-•	Creating LSTM model for text classification.
-•	Comparing CNN and LSTM model for text classification
+* Creating regression and evaluating the model with MAE and Loss score.
+* Creating CNN models
+* Training text classification & image classification model with different dataset and check the accuracy score for each model.
+* Creating LSTM model for text classification.
+* Comparing CNN and LSTM model for text classification
 Methods: -
-•	Created notebooks in GoogleColab.
-•	Downloaded the dataset from Kaggle.
-•	Trained model with that dataset.
-•	Plotted using tensorboard. 
+* Created notebooks in GoogleColab.
+* 	Downloaded the dataset from Kaggle.
+* 	Trained model with that dataset.
+* 	Plotted using tensorboard. 
 Workflow: -
 1.	![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/1_1.PNG)
         ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/1_2.PNG) 
@@ -50,13 +51,13 @@ Workflow: -
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/1_5.PNG)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/1_6.PNG)
 ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/1_7.PNG)
-2.     https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_1.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_2.PNG         
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_3.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_4.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_5.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_6.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_7.PNG
+2.     ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_1.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_2.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_3.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_4.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_5.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_6.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/2_7.PNG)
        
 
 
@@ -70,19 +71,19 @@ https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documenta
 
 
 
-3. https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/3_1.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/3_2.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/3_3.PNG
-4. https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/4_1.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/4_2.PNG
+3. ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/3_1.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/3_2.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/3_3.PNG)
+4. ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/4_1.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/4_2.PNG)
  
  
 
 
-5. https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_1.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_2.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_3.PNG
-https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_4.PNG
+5. ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_1.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_2.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_3.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_4.PNG)
 Model	Accuracy
 CNN	87.65
 LSTM	99.07
