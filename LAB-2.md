@@ -81,34 +81,17 @@ Workflow: -
  
 
 
-5. ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_1.PNG)
-![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_2.PNG)
-![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_3.PNG)
-![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_4.PNG)
-
-Model	Accuracy
+5. Model	Accuracy
 CNN	87.65
 LSTM	99.07
 
 The accuracy for LSTM model while text classification is higher than of CNN model, this is because of cell state and recurrent dropout. Dropping low priority feature over random dropping is always essential.  So LSTM model is best for text classification.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 6.
- 
-   
+ ![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_1.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_2.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_3.PNG)
+![](https://github.com/Dwarkamoye/Python-CS5590-490-0001/blob/master/Lab-2/Documentation/screenshot/5_4.PNG)
 
 
 
@@ -119,6 +102,13 @@ The accuracy for LSTM model while text classification is higher than of CNN mode
 
 
  
+
+
+
+
+
+
+
 
 
 
